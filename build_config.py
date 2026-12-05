@@ -12,12 +12,12 @@ FRONT = [
 BACK = [
     ('结语\u3000三个思想实验', 'back_epilogue.html', 'apxe'),
     ('本系列（九本书）', 'back_series.html', 'apxs'),
-    ('附录 A\u3000形式化：推导与解析', 'appendix_a.html', 'apxA'),
-    ('附录 B\u3000数据、实验与复算', 'appendix_b.html', 'apxB'),
+    ('附录 A\u3000形式化与证明', 'appendix_a.html', 'apxA'),
+    ('附录 B\u3000数据与复现', 'appendix_b.html', 'apxB'),
     ('附录 C\u3000协议与稳健性', 'appendix_c.html', 'apxC'),
     ('附录 D\u3000可证伪登记簿', 'appendix_d.html', 'apxD'),
     ('附录 E\u3000工具与清单', 'appendix_e.html', 'apxE'),
-    ('附录 F\u3000索引、符号与缺口', 'appendix_f.html', 'apxF'),
+    ('附录 F\u3000否证线总表', 'appendix_f.html', 'apxF'),
     ('参考文献', 'back_references.html', 'apxr'),
 ]
 
