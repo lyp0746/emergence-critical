@@ -5,13 +5,13 @@ ROOT_NAME = 'emergence-critical'
 
 FRONT = [
     ('总纲\u3000现实中不存在无限', 'front_finitude.html', 'finitude'),
-    ('前言\u3000五本书，其实是同一件事', 'front_intro.html', 'intro'),
+    ('前言\u3000从“如何取舍”到“何时变天”', 'front_intro.html', 'intro'),
     ('怎么读这本书', 'front_howto.html', 'howto'),
 ]
 
 BACK = [
     ('结语\u3000三个思想实验', 'back_epilogue.html', 'apxe'),
-    ('本系列（九本书）', 'back_series.html', 'apxs'),
+    ('本系列', 'back_series.html', 'apxs'),
     ('附录 A\u3000形式化与证明', 'appendix_a.html', 'apxA'),
     ('附录 B\u3000数据与复现', 'appendix_b.html', 'apxB'),
     ('附录 C\u3000协议与稳健性', 'appendix_c.html', 'apxC'),

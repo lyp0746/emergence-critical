@@ -1,21 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1414" width="1000" height="1414">
 <rect width="1000" height="1414" fill="#f7f4ec"/><rect x="0" y="0" width="1000" height="10" fill="#b8862f"/>
-<circle cx="810" cy="520" r="60" fill="none" stroke="#d8cfbc" stroke-width="1" opacity="0.45"/>
-<circle cx="810" cy="520" r="98" fill="none" stroke="#d8cfbc" stroke-width="1" opacity="0.45"/>
-<circle cx="810" cy="520" r="136" fill="none" stroke="#d8cfbc" stroke-width="1" opacity="0.45"/>
-<circle cx="810" cy="520" r="174" fill="none" stroke="#d8cfbc" stroke-width="1" opacity="0.45"/>
-<circle cx="810" cy="520" r="212" fill="none" stroke="#d8cfbc" stroke-width="1" opacity="0.45"/>
-<circle cx="810" cy="520" r="250" fill="none" stroke="#d8cfbc" stroke-width="1" opacity="0.45"/>
-<line x1="72" y1="760" x2="880" y2="760" stroke="#e2dac9" stroke-width="1"/>
-<line x1="72" y1="784" x2="820" y2="784" stroke="#e2dac9" stroke-width="1"/>
-<line x1="72" y1="808" x2="760" y2="808" stroke="#e2dac9" stroke-width="1"/>
-<line x1="72" y1="832" x2="700" y2="832" stroke="#e2dac9" stroke-width="1"/>
-<line x1="72" y1="856" x2="640" y2="856" stroke="#e2dac9" stroke-width="1"/>
+<g stroke="#c9bfa8" stroke-width="2">
+<line x1="612" y1="600" x2="612" y2="588"/><line x1="646" y1="600" x2="646" y2="574"/>
+<line x1="680" y1="600" x2="680" y2="556"/><line x1="714" y1="600" x2="714" y2="530"/>
+<line x1="748" y1="600" x2="748" y2="496"/><line x1="782" y1="600" x2="782" y2="454"/>
+</g>
+<g stroke="#b8862f" stroke-width="2.4">
+<line x1="816" y1="600" x2="816" y2="398"/><line x1="850" y1="600" x2="850" y2="322"/>
+<line x1="884" y1="600" x2="884" y2="288"/><line x1="918" y1="600" x2="918" y2="276"/>
+<line x1="950" y1="600" x2="950" y2="272"/>
+</g>
+<line x1="600" y1="420" x2="964" y2="420" stroke="#9c2b1f" stroke-width="2.2"/>
+<line x1="600" y1="600" x2="964" y2="600" stroke="#d8cfbc" stroke-width="1"/>
+<text x="946" y="404" font-size="15" fill="#8a6d2f" text-anchor="end" letter-spacing="6">临</text>
 <style>text{font-family:"Times New Roman","SimSun",serif}</style>
 <text x="72" y="120" font-size="19" fill="#8a6d2f" letter-spacing="3">有限系统的取舍　THE TRADEOFFS OF FINITE SYSTEMS</text>
-<text x="72" y="330" font-size="94" font-weight="700" fill="#1c1c1c">涌现的临界</text>
-<line x1="76" y1="610" x2="620" y2="610" stroke="#b8862f" stroke-width="2"/>
-<text x="76" y="665" font-size="26" fill="#3a3a3a">为什么有些变化回不去：临界、涌现与形式化的边界</text>
+<text x="72" y="330" font-size="96" font-weight="700" fill="#1c1c1c">涌现的临界</text>
+<text x="74" y="392" font-size="20" fill="#8a6d2f" letter-spacing="2">THE CRITICALITY OF EMERGENCE</text>
+<line x1="76" y1="600" x2="620" y2="600" stroke="#b8862f" stroke-width="2"/>
+<text x="76" y="655" font-size="27" fill="#3a3a3a">为什么有些变化回不去</text>
+<text x="76" y="700" font-size="22" fill="#5a5a5a">临界、涌现与形式化的边界</text>
+<text x="76" y="742" font-size="15" fill="#8a6d2f" letter-spacing="1">CRITICALITY, EMERGENCE AND THE LIMITS OF FORMALIZATION</text>
 <text x="72" y="1150" font-size="30" fill="#1c1c1c">李毅芃　著</text>
 <text x="72" y="1370" font-size="16" fill="#8a6d2f">2026 · CC BY 4.0</text>
 </svg>
